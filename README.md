@@ -40,7 +40,7 @@ assert extraction.value == {"total": Decimal("10.5")}
 - `AttemptsExhaustedError`: Raised when retry loops expire, containing the last observed `Issue`s.
 - `RecordedVision` / `FakeVision`: Test doubles for recording and simulating model outputs.
 
-## Why not <best-known alternative>?
+## Why not an existing alternative?
 
 Unlike provider-specific structured-output modes, this library is provider-neutral, allows for deterministic offline testing via dependency injection, and performs strict, local validation before accepting any model output.
 
